@@ -39,7 +39,7 @@ namespace MyProject
 
 ### Python Interop
 
-Because there are numerous ways to call functions in python from a C DLL, the following method is my preferred method. Note: I used Python version 3.8.3 for this method. There might be slight syntax differences between python versions for this method, but I recommend reading the python documentation for your specific version if this method does not work for it.
+Because there are numerous ways to call functions in python from a C DLL, the following method is my preferred method. Note: I used Python version 3.8.3 for this method. There might be slight syntax differences between python versions for this method, but I recommend reading the python documentation for your specific version if this syntax does not work for it.
 
 ```
 from ctypes import CDLL, CFUNCTYPE, c_double
