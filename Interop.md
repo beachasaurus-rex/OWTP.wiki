@@ -63,7 +63,7 @@ In English, this is the higher-level explanation of this method:
 3. Define named arguments for each input in the list; this step is technically optional, but I prefer defining everything.
 4. Use the function prototype to create a function that will utilize the function in the DLL.
 
-You may then use the function like this using named arguments - note that the order of that you input the named arguments does not matter after they have been defined:
+You may then use the function like this using named arguments - note that the order that you input the named arguments does not matter after they have been defined:
 ```
 myval = vPT(T=300,P=3)
 print("%5.10f"%myval)
